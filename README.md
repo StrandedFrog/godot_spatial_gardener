@@ -41,9 +41,9 @@ Want a test-drive? Go to the original project's [Releases](https://github.com/dr
 
 This plugin is installed the same way as other Godot plugins.
 
-Download the code by clicking green `Code` button and then `Download ZIP`. Unpack it anywhere you like.
+Download `godot_spatial_gardener_<version>-stripped.zip` from this fork's [Releases](https://github.com/StrandedFrog/godot_spatial_gardener/releases). Unpack it anywhere you like.
 
-Copy the folder `addons/dreadpon.spatial_gardener/` to `res://addons/` in your Godot project and enable it from `Project -> Project Settings -> Plugins`.
+Copy the folder `dreadpon.spatial_gardener/` to `res://addons/` in your Godot project and enable it from `Project -> Project Settings -> Plugins`.
 
 ![Paint 1](https://raw.githubusercontent.com/dreadpon/godot_spatial_gardener_media/main/readme/rdm_paint_1.jpg)
 

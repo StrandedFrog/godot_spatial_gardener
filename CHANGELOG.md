@@ -5,7 +5,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 <br/><br/>
 
-## v1.5.0 (StrandedFrog fork) - Unreleased
+## [v1.5.0](https://github.com/StrandedFrog/godot_spatial_gardener/releases/tag/v1.5.0) (StrandedFrog fork) - 2026-12-29
 
 First version of this fork, based on dreadpon's v1.4.1.
 
